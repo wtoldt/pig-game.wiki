@@ -36,7 +36,7 @@ const INITIAL_STATE = {
     // currentScore: 0 /displayed in PlayerPanel
   },
   currentPlayerId: 'p1', //state property key for current player
-  dieValue: 1, //die value rolled. displayed in PlayerPanel
+  dieValue: 1, //die value rolled. displayed in GameControls>Die
   winner: undefined //if set to a player id, then the game is over, and said player is winner
 };
 ```
